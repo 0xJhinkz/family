@@ -7,9 +7,9 @@
       "age_details": {
         "years": 20,
         "months": 10,
-        "days": 7,
-        "hours": 12,
-        "total_years": 20.852511415525115
+        "days": 8,
+        "hours": 13,
+        "total_years": 20.85525114155251
       }
     },
     {
@@ -19,9 +19,9 @@
       "age_details": {
         "years": 18,
         "months": 3,
-        "days": 28,
-        "hours": 12,
-        "total_years": 18.326712328767123
+        "days": 29,
+        "hours": 13,
+        "total_years": 18.32945205479452
       }
     },
     {
@@ -31,9 +31,9 @@
       "age_details": {
         "years": 2,
         "months": 3,
-        "days": 25,
-        "hours": 12,
-        "total_years": 2.3184931506849313
+        "days": 26,
+        "hours": 13,
+        "total_years": 2.3212328767123287
       }
     },
     {
@@ -43,9 +43,9 @@
       "age_details": {
         "years": 24,
         "months": 8,
-        "days": 12,
-        "hours": 12,
-        "total_years": 24.699543378995436
+        "days": 13,
+        "hours": 13,
+        "total_years": 24.702283105022833
       }
     },
     {
@@ -55,12 +55,12 @@
       "age_details": {
         "years": 22,
         "months": 3,
-        "days": 23,
-        "hours": 12,
-        "total_years": 22.313013698630137
+        "days": 24,
+        "hours": 13,
+        "total_years": 22.315753424657533
       }
     }
   ],
-  "last_updated": "2026-12-13",
-  "last_updated_full": "December 13, 2026 20:48:25 (WITA)"
+  "last_updated": "2026-12-14",
+  "last_updated_full": "December 14, 2026 21:26:47 (WITA)"
 }
