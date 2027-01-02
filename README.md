@@ -4,17 +4,17 @@ An automated system to track and update the ages of my siblings. The repository 
 
 ## Family Information
 
-> Last updated: January 01, 2027 14:08:46 (Denpasar, WITA Time (UTC+8))
+> Last updated: January 02, 2027 13:37:59 (Denpasar, WITA Time (UTC+8))
 
 Below are my siblings and their current ages:
 
 | Name | Birthdate | Age | Detailed Age |
 |------|-----------|-----|-------------|
-| Jay-r | February 14, 2006 | 20 | 20 years, 10 months, 26 days, 6 hours |
-| Noynoy | August 21, 2008 | 18 | 18 years, 4 months, 17 days, 6 hours |
-| Axel | August 20, 2024 | 2 | 2 years, 4 months, 14 days, 6 hours |
-| Russel | April 11, 2002 | 24 | 24 years, 9 months, 1 days, 6 hours |
-| Reinelyn | August 27, 2004 | 22 | 22 years, 4 months, 12 days, 6 hours |
+| Jay-r | February 14, 2006 | 20 | 20 years, 10 months, 27 days, 5 hours |
+| Noynoy | August 21, 2008 | 18 | 18 years, 4 months, 18 days, 5 hours |
+| Axel | August 20, 2024 | 2 | 2 years, 4 months, 15 days, 5 hours |
+| Russel | April 11, 2002 | 24 | 24 years, 9 months, 2 days, 5 hours |
+| Reinelyn | August 27, 2004 | 22 | 22 years, 4 months, 13 days, 5 hours |
 
 ## Contributing
 
